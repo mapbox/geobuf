@@ -85,7 +85,7 @@ Installs these nifty binaries:
 
 * `geobuf2json`: turn Geobuf from `stdin` or specified file to GeoJSON on `stdout`
 * `json2geobuf`: turn GeoJSON from `stdin` or specified file to Geobuf on `stdout`
-* `shp2geobuf`: given a Shapefile filename, send Geobuf on `stdout`
+* `shp2geobuf`: given a Shapefile filename, send Geobuf on `stdout` (requires the optional `shapefile` package: `npm install shapefile`)
 
 ```bash
 json2geobuf data.json > data.pbf
