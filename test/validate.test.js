@@ -110,3 +110,9 @@ function roundtripTest(geojson) {
 function getJSON(name) {
     return JSON.parse(readFileSync(new URL(`fixtures/${name}`, import.meta.url)));
 }
+
+test('roundtrip property names inherited from Object', roundtripTest({
+    type: 'Feature',
+    properties: {name: 'station', valueOf: 42, toString: 'description'},
+    geometry: {type: 'Point', coordinates: [1, 2]}
+}));
