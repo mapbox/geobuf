@@ -13,7 +13,7 @@ const geometryTypes = {
 };
 
 export function encode(obj, pbf) {
-    keys = {};
+    keys = Object.create(null);
     keysArr = [];
     dim = 0;
     e = 1;
